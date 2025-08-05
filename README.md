@@ -70,3 +70,4 @@ resultado = processor.executar(dados)
 3. Commit suas mudanças (`git commit -am 'Adiciona nova feature'`)
 4. Push para a branch (`git push origin feature/nova-feature`)
 5. Abra um Pull Request
+# Lang_chain
