@@ -1,0 +1,15 @@
+[
+  {
+    "id": "12345",
+    "timestamp": "2025-08-05T10:00:00Z",
+    "tipo": "analise_texto",
+    "valor": 0.85,
+    "descricao": "Exemplo de texto para análise"
+  },
+  {
+    "id": "12346",
+    "timestamp": "2025-08-05T10:01:00Z",
+    "tipo": "classificacao",
+    "descricao": "Item para classificação"
+  }
+]

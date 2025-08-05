@@ -1,0 +1,35 @@
+# Configurações do Agente de Processamento
+
+diretorios:
+  entrada: ./data/input/
+  processados: ./data/processed/
+  logs: ./logs/processamento/
+  metricas: ./metrics/processamento/
+
+schema_validacao:
+  campos_obrigatorios:
+    - id
+    - timestamp
+    - tipo
+  tipos:
+    id: string
+    timestamp: string
+    tipo: string
+    valor: number|optional
+    descricao: string|optional
+
+processamento:
+  max_tamanho_arquivo: "10MB"
+  formatos_suportados: [json, csv]
+  timeout_processamento: 30  # segundos
+
+logging:
+  nivel: INFO
+  rotacao: daily
+  retencao: 7d  # dias
+  formato: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+openai:
+  modelo_padrao: "gpt-3.5-turbo"
+  temperatura: 0.7
+  max_tokens: 1000
